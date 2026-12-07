@@ -1,7 +1,7 @@
 {
-  "trade_date": "2026-12-04",
-  "generated_at": "2026-12-04T10:23:32.282Z",
-  "evaluation_timestamp": "2026-12-04T15:00:00+08:00",
+  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-07T11:21:16.035Z",
+  "evaluation_timestamp": "2026-12-07T15:00:00+08:00",
   "framework_version": "market-state-a-f-100-state-machine-v0.2",
   "data_status": "complete",
   "source": "Tushare Pro",
@@ -16,29 +16,29 @@
   "trend_structural_state_source": "A-trend-state-v1.2.1",
   "modules": {
     "A": {
-      "score": 8.673779728944577,
+      "score": 6.73612081615743,
       "max": 30,
       "status": "complete",
       "version": "A-trend-state-v1.2.1",
       "subitems": {
         "T1": {
-          "score": 1.9877399875880057,
+          "score": 1.8935951398310864,
           "max": 6
         },
         "T2": {
-          "score": 1.7245636915345004,
+          "score": 0.9060216633831191,
           "max": 5
         },
         "T3": {
-          "score": 1.1972255743031377,
+          "score": 0.6666666666666666,
           "max": 5
         },
         "T4": {
-          "score": 0.5516679761497909,
+          "score": 0.21418761220825858,
           "max": 3
         },
         "T5": {
-          "score": 2.045915832702476,
+          "score": 1.8889830674016324,
           "max": 4
         },
         "T6": {
@@ -52,32 +52,32 @@
       },
       "index_details": {
         "上证指数": {
-          "trade_date": "2026-12-04",
-          "close": 3618.689,
-          "change_pct": -1.237230765082331,
-          "atr20": 53.08477000000005,
+          "trade_date": "2026-12-07",
+          "close": 3600.6209,
+          "change_pct": -0.49929960822828745,
+          "atr20": 53.80912000000005,
           "T1": {
-            "score": 2.1832417209833226,
-            "q_direction": 32.57906448525936,
-            "q_path": 27.131782945736433,
-            "d20_atr": -0.574334220530675,
-            "d40_atr": -3.6752970767321744,
-            "d_price": -1.8147193630112748,
+            "score": 1.9889951426402752,
+            "q_direction": 28.391385055284612,
+            "q_path": 26.59511031604055,
+            "d20_atr": -1.1182267987285477,
+            "d40_atr": -3.6540552976893137,
+            "d_price": -2.132558198312854,
             "vote": "down"
           },
           "T2": {
-            "score": 2.3010375658498847,
-            "q_momentum": 45.009902707696945,
-            "q_short_path": 32.476359338061464,
-            "r3_pct": -0.945288714278969,
-            "r5_pct": 0.3383403482857483,
-            "acceleration5_pct": 0.5472120792133828
+            "score": 1.0775778463920167,
+            "q_momentum": 13.592189941688105,
+            "q_short_path": 27.127659574468087,
+            "r3_pct": -1.8303893845038832,
+            "r5_pct": -2.010381189542332,
+            "acceleration5_pct": -1.599467342682373
           },
           "T3": {
-            "score": 1.5916767229094133,
-            "raw": 1.5,
+            "score": 1,
+            "raw": 1,
             "conditions": [
-              0.5,
+              0,
               1,
               0,
               0,
@@ -85,29 +85,29 @@
             ],
             "vote": "down",
             "crossing_count_20d": 2,
-            "p_congestion": 0.9083232770905867
+            "p_congestion": 1
           },
           "T4": {
-            "score": 0.7701655083416529,
+            "score": 0.26589317773788146,
             "state": "ema60_effective_break",
-            "q_ma_distance_change": 45.48174745661281,
+            "q_ma_distance_change": 13.584679832435667,
             "q_pullback_repair": 5
           },
           "T5": {
-            "score": 2.1799477666962153,
-            "z_star": 0.08997388334810771,
+            "score": 1.9870931104014466,
+            "z_star": -0.006453444799276682,
             "details": {
               "10": {
-                "efficiency": 0.22984207310288285,
-                "same_direction_participation": 0.6,
-                "displacement_atr": 1.59925530429914,
-                "z": 0.22984207310288285
+                "efficiency": 0.1613290882784638,
+                "same_direction_participation": 0.5,
+                "displacement_atr": 1.1461421409604908,
+                "z": 0.0833932179995605
               },
               "20": {
-                "efficiency": -0.05501464307174318,
-                "same_direction_participation": 0.5,
-                "displacement_atr": 0.574334220530675,
-                "z": -0.0032715764884090615
+                "efficiency": -0.10732504662521933,
+                "same_direction_participation": 0.55,
+                "displacement_atr": 1.1182267987285477,
+                "z": -0.06635121999850147
               }
             }
           },
@@ -131,53 +131,53 @@
             "state": "no_key_event",
             "event_date": null,
             "s_state": 0,
-            "clv": -0.7161911648192731,
+            "clv": 0.01901359916034629,
             "phase_permission": "normal"
           },
           "risk": {
-            "z_gap": 0.4069076686213341,
-            "z_close": -0.8539624453492064,
-            "z_low": -1.0624742275421029,
-            "yellow": true,
+            "z_gap": -0.2332652903448285,
+            "z_close": -0.33578136940354986,
+            "z_low": -0.7561933739113326,
+            "yellow": false,
             "red": false
           },
           "downside": {
-            "d1": 1.295942720763723,
+            "d1": 1.252983293556086,
             "d2": 0.8758949880668259,
-            "d3": 0.5857273264243139,
-            "pct_downside": 0.6760143198090692,
+            "d3": 0.5656327777897878,
+            "pct_downside": 0.6867541766109785,
             "pct_drawdown": 0.7810262529832935
           },
           "E4_state": 0
         },
         "深证成指": {
-          "trade_date": "2026-12-04",
-          "close": 10701.0591,
-          "change_pct": -3.027987602983706,
-          "atr20": 297.233175,
+          "trade_date": "2026-12-07",
+          "close": 10599.238,
+          "change_pct": -0.9515048842221652,
+          "atr20": 300.1236350000001,
           "T1": {
-            "score": 1.8394018308857196,
-            "q_direction": 23.610966990649466,
-            "q_path": 11.001788908765652,
-            "d20_atr": -1.5971346401692892,
-            "d40_atr": -6.52955142036214,
-            "d_price": -3.5701013522464295,
+            "score": 1.8310295967842587,
+            "q_direction": 23.410870141699238,
+            "q_path": 10.912343470483005,
+            "d20_atr": -1.820092242985131,
+            "d40_atr": -5.949652049229642,
+            "d_price": -3.471916165482935,
             "vote": "down"
           },
           "T2": {
-            "score": 1.713524031938498,
-            "q_momentum": 28.58948010200617,
-            "q_short_path": 11.554373522458633,
-            "r3_pct": -2.730547780425341,
-            "r5_pct": -1.0445654310230146,
-            "acceleration5_pct": 0.01737695411957174
+            "score": 0.8648071620333443,
+            "q_momentum": 5.274065925645305,
+            "q_short_path": 10.401891252955082,
+            "r3_pct": -4.187104002142905,
+            "r5_pct": -4.97141388422987,
+            "acceleration5_pct": -3.7461365171239045
           },
           "T3": {
-            "score": 1,
-            "raw": 1,
+            "score": 0.5,
+            "raw": 0.5,
             "conditions": [
               0,
-              1,
+              0.5,
               0,
               0,
               0
@@ -187,26 +187,26 @@
             "p_congestion": 1
           },
           "T4": {
-            "score": 0.5316921005385997,
+            "score": 0.22630610412926402,
             "state": "ema60_effective_break",
-            "q_ma_distance_change": 33.27348892878516,
+            "q_ma_distance_change": 10.652304009575104,
             "q_pullback_repair": 5
           },
           "T5": {
-            "score": 1.9085059197779046,
-            "z_star": -0.04574704011104764,
+            "score": 1.8244414487003977,
+            "z_star": -0.08777927564980116,
             "details": {
               "10": {
-                "efficiency": 0.20096978058904033,
-                "same_direction_participation": 0.4,
-                "displacement_atr": 1.496032870489646,
-                "z": 0.08006900297671049
+                "efficiency": 0.06844835511754135,
+                "same_direction_participation": 0.3,
+                "displacement_atr": 0.4826960729034174,
+                "z": 0
               },
               "20": {
-                "efficiency": -0.12962440216955307,
+                "efficiency": -0.14629879274966862,
                 "same_direction_participation": 0.65,
-                "displacement_atr": 1.5971346401692892,
-                "z": -0.12962440216955307
+                "displacement_atr": 1.820092242985131,
+                "z": -0.14629879274966862
               }
             }
           },
@@ -230,53 +230,53 @@
             "state": "no_key_event",
             "event_date": null,
             "s_state": 0,
-            "clv": -1,
+            "clv": -0.2703441617502553,
             "phase_permission": "normal"
           },
           "risk": {
-            "z_gap": 0.18599101530305204,
-            "z_close": -1.1241833957464527,
-            "z_low": -1.1241833957464527,
-            "yellow": true,
+            "z_gap": -0.3194373545422415,
+            "z_close": -0.33926385037953105,
+            "z_low": -0.6109728745621815,
+            "yellow": false,
             "red": false
           },
           "downside": {
-            "d1": 0.5059665871121717,
+            "d1": 0.49880668257756566,
             "d2": 0.3747016706443915,
-            "d3": 0.18423106185550464,
-            "pct_downside": 0.8735083532219571,
+            "d3": 0.15823402286378185,
+            "pct_downside": 0.8752983293556086,
             "pct_drawdown": 0.9063245823389021
           },
           "E4_state": 0
         },
         "创业板指": {
-          "trade_date": "2026-12-04",
-          "close": 2354.0882,
-          "change_pct": -4.4803373202845,
-          "atr20": 97.66692499999996,
+          "trade_date": "2026-12-07",
+          "close": 2301.0727,
+          "change_pct": -2.2520609040901696,
+          "atr20": 99.12458,
           "T1": {
-            "score": 1.940576410894975,
-            "q_direction": 25.49882974185143,
-            "q_path": 6.887298747763859,
-            "d20_atr": -1.1379881162430359,
-            "d40_atr": -7.057111709004868,
-            "d_price": -3.505637553347769,
+            "score": 1.8607606800687249,
+            "q_direction": 23.62347664672039,
+            "q_path": 6.61896243291592,
+            "d20_atr": -1.5888047142293051,
+            "d40_atr": -6.686041948424901,
+            "d_price": -3.6276996079075436,
             "vote": "down"
           },
           "T2": {
-            "score": 1.1591294768151181,
-            "q_momentum": 12.547927444532705,
-            "q_short_path": 5.348699763593379,
-            "r3_pct": -4.657732666815672,
-            "r5_pct": -3.677471884511563,
-            "acceleration5_pct": -2.5503588987966284
+            "score": 0.7756799817239959,
+            "q_momentum": 1.694201400339434,
+            "q_short_path": 4.63947990543735,
+            "r3_pct": -7.375420757305373,
+            "r5_pct": -9.484330309054222,
+            "acceleration5_pct": -7.882890313004501
           },
           "T3": {
-            "score": 1,
-            "raw": 1,
+            "score": 0.5,
+            "raw": 0.5,
             "conditions": [
               0,
-              1,
+              0.5,
               0,
               0,
               0
@@ -286,26 +286,26 @@
             "p_congestion": 1
           },
           "T4": {
-            "score": 0.3531463195691203,
+            "score": 0.15036355475763025,
             "state": "ema60_effective_break",
-            "q_ma_distance_change": 20.047875523638538,
+            "q_ma_distance_change": 5.026929982046679,
             "q_pullback_repair": 5
           },
           "T5": {
-            "score": 2.0492938116333077,
-            "z_star": 0.024646905816653804,
+            "score": 1.8554146431030527,
+            "z_star": -0.07229267844847369,
             "details": {
               "10": {
-                "efficiency": 0.19137197130892572,
-                "same_direction_participation": 0.5,
-                "displacement_atr": 1.4535197048540265,
-                "z": 0.14598155647985606
+                "efficiency": 0.028714917848674013,
+                "same_direction_participation": 0.4,
+                "displacement_atr": 0.21052699542333791,
+                "z": 0
               },
               "20": {
-                "efficiency": -0.0881565970591253,
+                "efficiency": -0.12048779741412283,
                 "same_direction_participation": 0.6,
-                "displacement_atr": 1.1379881162430359,
-                "z": -0.05624286129214771
+                "displacement_atr": 1.5888047142293051,
+                "z": -0.12048779741412283
               }
             }
           },
@@ -329,24 +329,24 @@
             "state": "no_key_event",
             "event_date": null,
             "s_state": 0,
-            "clv": -1,
+            "clv": -0.3770079067078414,
             "phase_permission": "normal"
           },
           "risk": {
-            "z_gap": 0.19830152326388736,
-            "z_close": -1.1305587843581655,
-            "z_low": -1.1305587843581655,
-            "yellow": true,
+            "z_gap": -0.3028956087380168,
+            "z_close": -0.5348370706841833,
+            "z_low": -0.7952023605043298,
+            "yellow": false,
             "red": false
           },
           "downside": {
-            "d1": 0.28400954653937927,
+            "d1": 0.26252983293556076,
             "d2": 0.26730310262529855,
-            "d3": 0.08798364820488003,
-            "pct_downside": 0.9289976133651552,
+            "d3": 0.06317700985584795,
+            "pct_downside": 0.9343675417661098,
             "pct_drawdown": 0.9331742243436754
           },
-          "E4_state": 0
+          "E4_state": -1
         }
       },
       "structural": {
@@ -357,8 +357,8 @@
         },
         "raw_candidate": "defense",
         "previous_raw_candidate": "defense",
-        "average_d_price": -2.9634860895351576,
-        "average_t3_raw": 1.1666666666666667,
+        "average_d_price": -3.077391323901111,
+        "average_t3_raw": 0.6666666666666666,
         "average_q_t6": 3.3333333333333335,
         "state": "defense",
         "confirmation": "two_day_confirmed"
@@ -366,88 +366,99 @@
       "t7_average": 1
     },
     "B": {
-      "score": 5.1695791459236435,
+      "score": 4.010889022537269,
       "max": 20,
       "status": "complete",
       "version": "B-market-breadth-v1.0",
       "universe": {
-        "n_t": 5015,
+        "n_t": 5017,
         "n_t_minus_1": 5015,
         "n_t_minus_2": 5015,
-        "ema20_coverage": 0.23728813559322035,
-        "ema20_data_coverage": 0.9966101694915255
+        "ema20_coverage": 0.18915686665337852,
+        "ema20_data_coverage": 0.9966115208291808
       },
       "subitems": {
         "B1": {
-          "score": 0.3107344632768361,
+          "score": 0,
           "max": 5,
-          "above_ema20": 1190,
-          "valid_ema20": 4998,
-          "coverage": 0.23728813559322035
+          "above_ema20": 949,
+          "valid_ema20": 5000,
+          "coverage": 0.18915686665337852
         },
         "B2": {
           "score": 0,
           "max": 5,
           "today": {
+            "n": 5017,
+            "strong_up": 300,
+            "strong_down": 1204,
+            "net": -0.1801873629659159,
+            "participation": 0.29978074546541755
+          },
+          "previous": {
             "n": 5015,
             "strong_up": 110,
             "strong_down": 3124,
             "net": -0.6009970089730807,
             "participation": 0.6448654037886341
           },
-          "previous": {
-            "n": 5015,
-            "strong_up": 416,
-            "strong_down": 221,
-            "net": 0.038883349950149554,
-            "participation": 0.12701894317048854
-          },
-          "smooth_net": -0.3877035559986706,
-          "extreme_warning": true
+          "smooth_net": -0.32045724496830413,
+          "extreme_warning": false
         },
         "B3": {
-          "score": 1.8875965500546947,
+          "score": 1.0094590940191537,
           "max": 4,
           "today": {
+            "advancing": 1482,
+            "declining": 3410,
+            "raw": 0.3029435813573181
+          },
+          "previous": {
             "advancing": 427,
             "declining": 4569,
             "raw": 0.0854683746997598
           },
-          "previous": {
+          "two_days_back": {
             "advancing": 3240,
             "declining": 1626,
             "raw": 0.6658446362515413
           },
-          "two_days_back": {
-            "advancing": 3390,
-            "declining": 1466,
-            "raw": 0.6981054365733114
-          },
-          "p3": 0.4831394825082042
+          "p3": 0.35141886410287304
         },
         "B4": {
-          "score": 1.4218260336554516,
+          "score": 1.6091845153039943,
           "max": 3,
           "today": {
-            "new_highs": 97,
-            "new_lows": 219,
-            "evaluated": 4991,
-            "net": -0.024443999198557404,
-            "participation": 0.06331396513724705
+            "new_highs": 164,
+            "new_lows": 149,
+            "evaluated": 4993,
+            "net": 0.003004205888243541,
+            "participation": 0.06268776286801522
           },
           "previous": {
-            "new_highs": 166,
-            "new_lows": 0,
-            "evaluated": 4992,
-            "net": 0.03325320512820513,
-            "participation": 0.03325320512820513
+            "new_highs": 99,
+            "new_lows": 20,
+            "evaluated": 4991,
+            "net": 0.01582849128431176,
+            "participation": 0.023842917251051893
           },
-          "smooth_extreme": -0.005211597756303227
+          "smooth_extreme": 0.007278967686932948
         },
         "B5": {
-          "score": 1.5494220989366614,
+          "score": 1.3922454132141207,
           "max": 3,
           "today": {
+            "limit_up": 51,
+            "limit_down": 47,
+            "touched_up": 83,
+            "covered": 5017,
+            "coverage": 1,
+            "direction": 0.04081632653061183,
+            "participation": 0.019533585808251944,
+            "seal_rate": 0.6144578313253012,
+            "blow_rate": 0.3855421686746988
+          },
+          "previous": {
             "limit_up": 37,
             "limit_down": 68,
             "touched_up": 67,
@@ -458,76 +469,65 @@
             "seal_rate": 0.5522388059701493,
             "blow_rate": 0.44776119402985076
           },
-          "previous": {
-            "limit_up": 87,
-            "limit_down": 16,
-            "touched_up": 125,
-            "covered": 5015,
-            "coverage": 1,
-            "direction": 0.6893203883495079,
-            "participation": 0.02053838484546361,
-            "seal_rate": 0.696,
-            "blow_rate": 0.304
-          },
-          "smooth": 0.03294806595777433,
+          "smooth": -0.07183639119058627,
           "official_limit_coverage_ok": true
         }
       }
     },
     "C": {
-      "score": 4.773983239104359,
+      "score": 3.6078800974589003,
       "max": 15,
       "status": "complete",
       "version": "C-turnover-liquidity-v0.1",
       "unit": "CNY",
       "subitems": {
         "C1": {
-          "score": 2.9901942817664056,
+          "score": 2.480714564579081,
           "max": 4,
-          "amount_total_cny": 2002440104514.098,
+          "amount_total_cny": 1560323427866.7393,
           "base20_cny": 1572129981265.7407,
-          "ratio_t": 1.2737115431778163,
-          "smooth": 1.1980388563532811
+          "ratio_t": 0.9924900908069345,
+          "smooth": 1.0961429129158162
         },
         "C2": {
-          "score": 1.7837889573379528,
+          "score": 1.127165532879819,
           "max": 4,
           "today": {
+            "active": 1365,
+            "valid": 5000,
+            "raw": 0.273
+          },
+          "previous": {
             "active": 2805,
             "valid": 4998,
             "raw": 0.5612244897959183
           },
-          "previous": {
-            "active": 1401,
-            "valid": 4999,
-            "raw": 0.28025605121024205
-          },
-          "smooth": 0.46756834360069294
+          "smooth": 0.3690748299319728
         },
         "C3": {
           "score": 0,
           "max": 3,
-          "today_concentration10": 0.6079356479253927,
-          "previous_concentration10": 0.5944660454929497,
-          "smooth": 0.6034457804479118
+          "today_concentration10": 0.5962119992516522,
+          "previous_concentration10": 0.6079356479253927,
+          "smooth": 0.600119882142899
         },
         "C4": {
           "score": 0,
           "max": 4,
-          "today_net": -0.5775079996792416,
-          "previous_net": -0.013600602159682024,
-          "smooth": -0.38953886717272174
+          "today_net": -0.27397863725538507,
+          "previous_net": -0.5775079996792416,
+          "smooth": -0.3751550913966706
         }
       }
     },
     "D": {
-      "score": 1.9538114626541423,
+      "score": 1.7021831481616094,
       "max": 15,
       "status": "complete",
       "version": "D-volatility-downside-risk-v0.1",
       "subitems": {
         "D1": {
-          "score": 0.6953062848050914,
+          "score": 0.6714399363564042,
           "max": 4
         },
         "D2": {
@@ -535,36 +535,36 @@
           "max": 4
         },
         "D3": {
-          "score": 0.28598067882823286,
+          "score": 0.26234793683647256,
           "max": 3
         },
         "D4": {
-          "score": 0.12071778140293632,
+          "score": 0.097799511002445,
           "max": 2,
-          "left_tail_raw": 0.0843392,
-          "smooth": 0.06716525,
-          "percentile": 0.9396411092985318
+          "left_tail_raw": 0.064446,
+          "smooth": 0.07107706666666667,
+          "percentile": 0.9511002444987775
         },
         "D5": {
-          "score": 0.3458401305057097,
+          "score": 0.1646291768541157,
           "max": 2,
-          "dispersion_raw": 0.032708749999999995,
-          "smooth": 0.027306166666666663,
-          "percentile": 0.8270799347471451
+          "dispersion_raw": 0.038405,
+          "smooth": 0.031242583333333334,
+          "percentile": 0.9176854115729421
         }
       },
       "baseline": {
-        "sessions": 1227,
+        "sessions": 1228,
         "required_sessions": 250,
         "status": "ready"
       },
       "cross_section_quality": {
-        "universe_count": 5220,
-        "coverage": 0.9992343032159265
+        "universe_count": 5221,
+        "coverage": 0.9994257274119449
       }
     },
     "E": {
-      "score": 5.095494111623143,
+      "score": 4.131336405529954,
       "max": 10,
       "status": "complete",
       "version": "E-market-structure-v0.1",
@@ -574,32 +574,41 @@
       "coverage": 1,
       "subitems": {
         "E1": {
-          "score": 0.7741935483870965,
+          "score": 0,
           "max": 3,
-          "above_t": 0.25806451612903225,
-          "above_previous": 0.5483870967741935,
-          "smooth": 0.3548387096774193
+          "above_t": 0.16129032258064516,
+          "above_previous": 0.25806451612903225,
+          "smooth": 0.19354838709677416
         },
         "E2": {
-          "score": 0.96415770609319,
+          "score": 1.10752688172043,
           "max": 2,
           "today": {
+            "new_highs": 2,
+            "new_lows": 0,
+            "net": 0.06451612903225806
+          },
+          "previous": {
             "new_highs": 1,
             "new_lows": 2,
             "net": -0.03225806451612903
           },
-          "previous": {
-            "new_highs": 2,
-            "new_lows": 1,
-            "net": 0.03225806451612903
-          },
-          "smooth": -0.01075268817204301
+          "smooth": 0.03225806451612903
         },
         "E3": {
           "score": 2.357142857142857,
           "max": 3,
           "persistence": 0.7857142857142857,
           "leader_sets": {
+            "2026-12-07": [
+              "801120.SI",
+              "801110.SI",
+              "801780.SI",
+              "801750.SI",
+              "801080.SI",
+              "801170.SI",
+              "801160.SI"
+            ],
             "2026-12-04": [
               "801110.SI",
               "801780.SI",
@@ -635,36 +644,45 @@
               "801780.SI",
               "801750.SI",
               "801160.SI"
-            ],
-            "2026-11-30": [
-              "801080.SI",
-              "801110.SI",
-              "801770.SI",
-              "801750.SI",
-              "801780.SI",
-              "801790.SI",
-              "801890.SI"
             ]
           }
         },
         "E4": {
-          "score": 1,
+          "score": 0.6666666666666667,
           "max": 2,
           "index_states": {
             "上证指数": 0,
             "深证成指": 0,
-            "创业板指": 0
+            "创业板指": -1
           }
         }
       }
     },
     "F": {
-      "score": 4.1733539523192125,
+      "score": 4.713666611562441,
       "max": 10,
       "status": "complete",
       "version": "F-sentiment-trading-ecology-v0.1",
       "event_set_reconciliation": {
         "today": {
+          "first_limit_up": 41,
+          "limit_down": 47,
+          "direction": -0.06818181818181741,
+          "participation": 0.01754036276659358,
+          "f1_raw": -0.06818181818181741,
+          "promotion_rate": 0.18518518518518517,
+          "eligible_first_previous": 27,
+          "promoted": 5,
+          "board_height": 4,
+          "premium": 0.016260754686162823,
+          "premium_sample": 37,
+          "seal_rate": 0.6144578313253012,
+          "touch_limit_up": 83,
+          "close_limit_up": 51,
+          "failed_limit_up": 32,
+          "coverage": 1
+        },
+        "previous": {
           "first_limit_up": 27,
           "limit_down": 68,
           "direction": -0.4315789473684165,
@@ -681,76 +699,58 @@
           "close_limit_up": 37,
           "failed_limit_up": 30,
           "coverage": 1
-        },
-        "previous": {
-          "first_limit_up": 73,
-          "limit_down": 16,
-          "direction": 0.64044943820224,
-          "participation": 0.017746759720837488,
-          "f1_raw": 0.64044943820224,
-          "promotion_rate": 0.17142857142857143,
-          "eligible_first_previous": 70,
-          "promoted": 12,
-          "board_height": 6,
-          "premium": 0.010896287959153487,
-          "premium_sample": 82,
-          "seal_rate": 0.696,
-          "touch_limit_up": 125,
-          "close_limit_up": 87,
-          "failed_limit_up": 38,
-          "coverage": 1
         }
       },
       "subitems": {
         "F1": {
-          "score": 0.9257638478218023,
+          "score": 0.8106858054226496,
           "max": 2,
           "today": {
-            "first_limit_up": 27,
-            "limit_down": 68,
-            "direction": -0.4315789473684165,
-            "participation": 0.018943170488534396,
-            "f1_raw": -0.4315789473684165,
-            "promotion_rate": 0.0958904109589041,
-            "eligible_first_previous": 73,
-            "promoted": 7,
-            "board_height": 3,
-            "premium": -0.03056162213638071,
-            "premium_sample": 87,
-            "seal_rate": 0.5522388059701493,
-            "touch_limit_up": 67,
-            "close_limit_up": 37,
-            "failed_limit_up": 30,
+            "first_limit_up": 41,
+            "limit_down": 47,
+            "direction": -0.06818181818181741,
+            "participation": 0.01754036276659358,
+            "f1_raw": -0.06818181818181741,
+            "promotion_rate": 0.18518518518518517,
+            "eligible_first_previous": 27,
+            "promoted": 5,
+            "board_height": 4,
+            "premium": 0.016260754686162823,
+            "premium_sample": 37,
+            "seal_rate": 0.6144578313253012,
+            "touch_limit_up": 83,
+            "close_limit_up": 51,
+            "failed_limit_up": 32,
             "coverage": 1
           },
-          "previous_f1_raw": 0.64044943820224,
-          "smooth": -0.07423615217819768
+          "previous_f1_raw": -0.4315789473684165,
+          "smooth": -0.18931419457735044
         },
         "F2": {
-          "score": 0.10534898891063274,
+          "score": 0.2771013022154574,
           "max": 2,
-          "smooth_promotion": 0.12106979778212655,
+          "smooth_promotion": 0.15542026044309148,
           "event_empty": false
         },
         "F3": {
-          "score": 1.5,
+          "score": 1.4166666666666667,
           "max": 2,
-          "raw_today": 1.25,
-          "raw_previous": 2,
-          "board_height": 3
+          "raw_today": 1.5,
+          "raw_previous": 1.25,
+          "board_height": 4
         },
         "F4": {
-          "score": 0.4419227076265784,
+          "score": 1.0217765248438326,
           "max": 2,
-          "smooth_premium": -0.016742318771202646,
-          "premium": -0.03056162213638071,
+          "smooth_premium": 0.0006532957453149792,
+          "premium": 0.016260754686162823,
           "event_empty": false
         },
         "F5": {
-          "score": 1.200318407960199,
+          "score": 1.1874363124138345,
           "max": 2,
-          "smooth_seal_rate": 0.6001592039800995,
-          "seal_rate": 0.5522388059701493,
+          "smooth_seal_rate": 0.5937181562069173,
+          "seal_rate": 0.6144578313253012,
           "event_empty": false
         }
       }
@@ -759,7 +759,7 @@
   "module_meta": {
     "A": {
       "name": "趋势状态",
-      "score": 8.67,
+      "score": 6.74,
       "max": 30,
       "status": "complete",
       "version": "A-trend-state-v1.2.1",
@@ -767,66 +767,66 @@
     },
     "B": {
       "name": "市场广度",
-      "score": 5.17,
+      "score": 4.01,
       "max": 20,
       "status": "complete",
       "version": "B-market-breadth-v1.0",
-      "driver": "站上 EMA20 23.7%，强涨跌净广度 -38.8%"
+      "driver": "站上 EMA20 18.9%，强涨跌净广度 -32%"
     },
     "C": {
       "name": "成交与流动性",
-      "score": 4.77,
+      "score": 3.61,
       "max": 15,
       "status": "complete",
       "version": "C-turnover-liquidity-v0.1",
-      "driver": "成交容量比 1.2，涨跌成交净额 -39%"
+      "driver": "成交容量比 1.1，涨跌成交净额 -37.5%"
     },
     "D": {
       "name": "波动与下行风险",
-      "score": 1.95,
+      "score": 1.7,
       "max": 15,
       "status": "complete",
       "version": "D-volatility-downside-risk-v0.1",
-      "driver": "三指数波动安全 1.5/11，左尾风险分位 94%"
+      "driver": "三指数波动安全 1.4/11，左尾风险分位 95.1%"
     },
     "E": {
       "name": "市场结构",
-      "score": 5.1,
+      "score": 4.13,
       "max": 10,
       "status": "complete",
       "version": "E-market-structure-v0.1",
-      "driver": "行业 EMA20 覆盖 35.5%，龙头延续 78.6%"
+      "driver": "行业 EMA20 覆盖 19.4%，龙头延续 78.6%"
     },
     "F": {
       "name": "情绪与交易生态",
-      "score": 4.17,
+      "score": 4.71,
       "max": 10,
       "status": "complete",
       "version": "F-sentiment-trading-ecology-v0.1",
-      "driver": "最高 3 板，封板率 55.2%"
+      "driver": "最高 4 板，封板率 61.4%"
     }
   },
-  "total_score": 29.840001640569078,
+  "total_score": 24.9020761014076,
   "max_score": 100,
-  "guidance_position_pct": 29.840001640569078,
+  "guidance_position_pct": 24.9020761014076,
   "risk_overlay": {
     "level": "R1",
-    "reason": "两个及以上指数触发黄色风险，或任一指数触发红色风险",
+    "reason": "R1 解除需要两日确认，当前保留风险警告",
     "extreme_risk_overlay": false,
-    "release_counter": 0,
+    "release_counter": 1,
     "raw_current": {
+      "level": "R0",
+      "yellow_count": 0,
+      "red_count": 0,
+      "average_z_close": -0.40329409682242146,
+      "average_z_gap": -0.28519941787502895
+    },
+    "raw_previous": {
       "level": "R1",
       "yellow_count": 3,
       "red_count": 0,
       "average_z_close": -1.0362348751512747,
       "average_z_gap": 0.26373340239609117
-    },
-    "raw_previous": {
-      "level": "R0",
-      "yellow_count": 0,
-      "red_count": 0,
-      "average_z_close": -0.12232491597097266,
-      "average_z_gap": -0.1884636271238623
     }
   },
   "execution": {
@@ -845,17 +845,10 @@
     "000001.SH": {
       "code": "000001.SH",
       "name": "上证指数",
-      "close": 3618.689,
-      "change_pct": -0.012372307650823311,
-      "atr20": 53.08477000000005,
+      "close": 3600.6209,
+      "change_pct": -0.0049929960822828745,
+      "atr20": 53.80912000000005,
       "rows": [
-        {
-          "date": "2026-06-11",
-          "open": 3979.7057,
-          "high": 3997.4777,
-          "low": 3958.4371,
-          "close": 3987.0147
-        },
         {
           "date": "2026-06-12",
           "open": 4017.8648,
@@ -1688,23 +1681,23 @@
           "high": 3685.622,
           "low": 3607.6202,
           "close": 3618.689
+        },
+        {
+          "date": "2026-12-07",
+          "open": 3606.1372,
+          "high": 3622.3987,
+          "low": 3577.9989,
+          "close": 3600.6209
         }
       ]
     },
     "399001.SZ": {
       "code": "399001.SZ",
       "name": "深证成指",
-      "close": 10701.0591,
-      "change_pct": -0.03027987602983706,
-      "atr20": 297.233175,
+      "close": 10599.238,
+      "change_pct": -0.009515048842221652,
+      "atr20": 300.1236350000001,
       "rows": [
-        {
-          "date": "2026-06-11",
-          "open": 14889.5674,
-          "high": 15062.7476,
-          "low": 14706.0861,
-          "close": 14851.9751
-        },
         {
           "date": "2026-06-12",
           "open": 15149.5195,
@@ -2537,23 +2530,23 @@
           "high": 11147.6066,
           "low": 10701.0591,
           "close": 10701.0591
+        },
+        {
+          "date": "2026-12-07",
+          "open": 10605.1884,
+          "high": 10741.2116,
+          "low": 10517.6917,
+          "close": 10599.238
         }
       ]
     },
     "399006.SZ": {
       "code": "399006.SZ",
       "name": "创业板指",
-      "close": 2354.0882,
-      "change_pct": -0.044803373202845,
-      "atr20": 97.66692499999996,
+      "close": 2301.0727,
+      "change_pct": -0.022520609040901696,
+      "atr20": 99.12458,
       "rows": [
-        {
-          "date": "2026-06-11",
-          "open": 3839.1872,
-          "high": 3910.278,
-          "low": 3755.6132,
-          "close": 3811.246
-        },
         {
           "date": "2026-06-12",
           "open": 3921.0888,
@@ -3386,6 +3379,13 @@
           "high": 2502.8238,
           "low": 2354.0882,
           "close": 2354.0882
+        },
+        {
+          "date": "2026-12-07",
+          "open": 2324.0638,
+          "high": 2358.1178,
+          "low": 2275.2641,
+          "close": 2301.0727
         }
       ]
     }
@@ -3408,13 +3408,13 @@
         "name": "点时 ST 状态",
         "api": "stock_st",
         "status": "ok",
-        "records": 6289
+        "records": 6285
       },
       {
         "name": "复权因子",
         "api": "adj_factor",
         "status": "ok",
-        "records": 172760
+        "records": 172766
       },
       {
         "name": "全市场日线",
@@ -3438,8 +3438,8 @@
     ],
     "complete_modules": 6,
     "total_modules": 6,
-    "universe_size": 5015,
-    "baseline_sessions": 1227,
+    "universe_size": 5017,
+    "baseline_sessions": 1228,
     "baseline_required": 250
   },
   "warnings": [
